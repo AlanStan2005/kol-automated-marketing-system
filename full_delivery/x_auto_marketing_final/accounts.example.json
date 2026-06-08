@@ -1,0 +1,33 @@
+{
+  "account_1": {
+    "level": 2,
+    "created_at": "",
+    "auth_token": "",
+    "ct0": "",
+    "cookies": [
+      {
+        "domain": ".x.com",
+        "hostOnly": false,
+        "httpOnly": true,
+        "name": "auth_token",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "value": ""
+      },
+      {
+        "domain": ".x.com",
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "ct0",
+        "path": "/",
+        "sameSite": "lax",
+        "secure": true,
+        "session": false,
+        "value": ""
+      }
+    ],
+    "quota": {}
+  }
+}

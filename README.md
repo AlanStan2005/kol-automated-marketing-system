@@ -11,6 +11,9 @@
 - `src/message_generation.py`：差异化私信与评论文案模板。
 - `src/outreach_scheduler.py`：Cookie 会话、频控、随机停顿、账号轮换等触达调度。
 - `src/funnel_metrics.py`：Top 候选命中率、有效回复率、意向线索转化率计算。
+- `full_delivery/x_auto_marketing_final/`：原始交付版自动化营销系统代码。
+- `reference_scripts/twitter_growth_reference/`：X/Twitter 关键词搜索、KOL 采集、私信、转评赞、监控等参考脚本。
+- `docs/ENGINEERING_WORKFLOW.md`：目标人群筛选、LLM 标签归纳、私信生成和触达漏斗说明。
 
 ## 示例指标
 
